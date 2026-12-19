@@ -10,24 +10,18 @@
   <style>
     :root {
       --bg-deep: #061812;
-      --bg-mid: #0c2b20;
       --bg-panel: #092119;
       --glass: rgba(10, 38, 28, 0.72);
       --glass-border: rgba(167, 243, 208, 0.18);
       --text: #f3f7f4;
       --muted: rgba(243, 247, 244, 0.74);
       --gold: #eab308;
-      --gold-soft: rgba(234, 179, 8, 0.16);
       --emerald-glow: rgba(16, 185, 129, 0.24);
       --line: rgba(255, 255, 255, 0.12);
       --radius: 16px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     html {
       scroll-behavior: smooth;
@@ -44,18 +38,10 @@
       overflow-x: hidden;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
-    .wrap {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
 
-    /* Hero */
     .hero {
       min-height: 100vh;
       padding: 22px 0 36px;
@@ -82,41 +68,12 @@
       backdrop-filter: blur(14px);
     }
 
-    .brand {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.1;
-    }
+    .brand { display: flex; flex-direction: column; line-height: 1.1; }
+    .brand-name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600; }
+    .brand-sub { font-size: 11px; color: var(--muted); }
 
-    .brand-name {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 24px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-    }
-
-    .brand-sub {
-      font-size: 11px;
-      color: var(--muted);
-    }
-
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .nav-links a:hover {
-      color: #ffffff;
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 20px; font-size: 13px; color: var(--muted); }
+    .nav-links a:hover { color: #ffffff; }
 
     .btn-gold {
       display: inline-flex;
@@ -144,12 +101,7 @@
       white-space: nowrap;
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 36px;
-      align-items: center;
-    }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: center; }
 
     .hero-title {
       font-family: 'Cormorant Garamond', Georgia, serif;
@@ -160,26 +112,9 @@
       text-transform: uppercase;
     }
 
-    .hero-kicker {
-      margin-top: 18px;
-      font-size: 16px;
-      font-weight: 500;
-      color: #fde68a;
-    }
-
-    .hero-copy {
-      margin-top: 10px;
-      max-width: 520px;
-      font-size: 15px;
-      color: var(--muted);
-    }
-
-    .hero-ctas {
-      margin-top: 24px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+    .hero-kicker { margin-top: 18px; font-size: 16px; font-weight: 500; color: #fde68a; }
+    .hero-copy { margin-top: 10px; max-width: 520px; font-size: 15px; color: var(--muted); }
+    .hero-ctas { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; }
 
     .hero-visual {
       position: relative;
@@ -190,22 +125,9 @@
       min-height: 360px;
     }
 
-    .hero-visual img {
-      width: 100%;
-      height: 100%;
-      min-height: 360px;
-      object-fit: cover;
-      display: block;
-    }
+    .hero-visual img { width: 100%; height: 100%; min-height: 360px; object-fit: cover; display: block; }
 
-    .hero-badges {
-      position: absolute;
-      right: 14px;
-      top: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+    .hero-badges { position: absolute; right: 14px; top: 14px; display: flex; flex-direction: column; gap: 8px; }
 
     .badge {
       padding: 8px 12px;
@@ -217,20 +139,10 @@
       line-height: 1.3;
     }
 
-    .badge strong {
-      display: block;
-      color: #ffffff;
-    }
+    .badge strong { display: block; color: #ffffff; }
+    .badge span { color: var(--muted); }
 
-    .badge span {
-      color: var(--muted);
-    }
-
-    .features {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-    }
+    .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 
     .feature-box {
       padding: 16px 18px;
@@ -239,17 +151,8 @@
       border: 1px solid var(--line);
     }
 
-    .feature-box strong {
-      display: block;
-      font-size: 14px;
-      margin-bottom: 2px;
-    }
-
-    .feature-box span {
-      display: block;
-      font-size: 12px;
-      color: var(--muted);
-    }
+    .feature-box strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .feature-box span { display: block; font-size: 12px; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -287,44 +190,23 @@
       </div>
 
       <div class="hero-visual">
-        <img src="143989.jpg" alt="Swat Valley rough emerald parcel under inspection lamp" />
+        <img src="IMG-20261219-WA0004.jpg" alt="Swat Valley emerald showcase" />
         <div class="hero-badges">
-          <div class="badge">
-            <strong>Swat Origin</strong>
-            <span>Natural Emeralds</span>
-          </div>
-          <div class="badge">
-            <strong>10+ Years</strong>
-            <span>Arshad Iqbal</span>
-          </div>
+          <div class="badge"><strong>Swat Origin</strong><span>Natural Emeralds</span></div>
+          <div class="badge"><strong>10+ Years</strong><span>Arshad Iqbal</span></div>
         </div>
       </div>
     </div>
 
     <div class="wrap features">
-      <div class="feature-box">
-        <strong>Origin Focus</strong>
-        <span>Swat, Pakistan</span>
-      </div>
-      <div class="feature-box">
-        <strong>Arshad Iqbal</strong>
-        <span>10+ Years Experience</span>
-      </div>
-      <div class="feature-box">
-        <strong>Gem Selection</strong>
-        <span>Emeralds, Rubies &amp; Tourmaline</span>
-      </div>
-      <div class="feature-box">
-        <strong>Direct Inquiry</strong>
-        <span>+92 310 9542641</span>
-      </div>
+      <div class="feature-box"><strong>Origin Focus</strong><span>Swat, Pakistan</span></div>
+      <div class="feature-box"><strong>Arshad Iqbal</strong><span>10+ Years Experience</span></div>
+      <div class="feature-box"><strong>Gem Selection</strong><span>Emeralds, Rubies &amp; Tourmaline</span></div>
+      <div class="feature-box"><strong>Direct Inquiry</strong><span>+92 310 9542641</span></div>
     </div>
   </header>
     <style>
-    .section {
-      padding: 72px 0;
-      border-bottom: 1px solid var(--line);
-    }
+    .section { padding: 72px 0; border-bottom: 1px solid var(--line); }
 
     .section-head {
       display: flex;
@@ -340,76 +222,58 @@
       font-size: clamp(2rem, 4vw, 2.85rem);
       font-weight: 600;
       line-height: 1.05;
-      letter-spacing: -0.01em;
     }
 
-    .section-head p {
-      max-width: 420px;
-      font-size: 14px;
-      color: var(--muted);
-    }
+    .section-head p { max-width: 420px; font-size: 14px; color: var(--muted); }
 
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 
     .card {
+      position: relative;
       border-radius: var(--radius);
       overflow: hidden;
       background: var(--bg-panel);
       border: 1px solid var(--line);
       display: flex;
       flex-direction: column;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(52, 211, 153, 0.45);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 28px rgba(16, 185, 129, 0.14);
     }
 
     .card-media {
+      position: relative;
       aspect-ratio: 4 / 3;
       width: 100%;
       overflow: hidden;
       background: #040e0a;
+      cursor: zoom-in;
     }
 
-    .card-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.35s ease;
+    .card-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 35%, rgba(167, 243, 208, 0.14) 50%, transparent 65%);
+      transform: translateX(-120%);
+      transition: transform 0.65s ease;
     }
 
-    .card:hover .card-media img {
-      transform: scale(1.03);
-    }
+    .card:hover .card-media::after { transform: translateX(120%); }
 
-    .card-body {
-      padding: 14px 16px;
-    }
+    .card-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+    .card:hover .card-media img { transform: scale(1.03); }
 
-    .card-body h3 {
-      font-size: 15px;
-      font-weight: 500;
-      margin-bottom: 2px;
-    }
+    .card-body { padding: 14px 16px; }
+    .card-body h3 { font-size: 15px; font-weight: 500; margin-bottom: 2px; }
+    .card-body span { font-size: 12.5px; color: var(--muted); }
 
-    .card-body span {
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-
-    .dealer-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-      align-items: stretch;
-    }
-
-    .dealer-photos {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
+    .dealer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: stretch; }
+    .dealer-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 
     .dealer-photos img {
       width: 100%;
@@ -432,24 +296,10 @@
       gap: 14px;
     }
 
-    .dealer-bio h3 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 32px;
-      font-weight: 600;
-      line-height: 1.05;
-    }
+    .dealer-bio h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 32px; font-weight: 600; line-height: 1.05; }
+    .dealer-bio p { font-size: 14.5px; color: var(--muted); }
 
-    .dealer-bio p {
-      font-size: 14.5px;
-      color: var(--muted);
-    }
-
-    .dealer-stats {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-top: 4px;
-    }
+    .dealer-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 4px; }
 
     .stat {
       padding: 12px 14px;
@@ -458,30 +308,11 @@
       border: 1px solid var(--line);
     }
 
-    .stat strong {
-      display: block;
-      font-size: 14px;
-      color: #fde68a;
-    }
+    .stat strong { display: block; font-size: 14px; color: #fde68a; }
+    .stat span { font-size: 12px; color: var(--muted); }
 
-    .stat span {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .video-wrap {
-      border-radius: 18px;
-      overflow: hidden;
-      border: 1px solid var(--glass-border);
-      background: #030b08;
-    }
-
-    .video-wrap video {
-      width: 100%;
-      max-height: 540px;
-      display: block;
-      background: #000;
-    }
+    .video-wrap { border-radius: 18px; overflow: hidden; border: 1px solid var(--glass-border); background: #030b08; }
+    .video-wrap video { width: 100%; max-height: 540px; display: block; background: #000; }
 
     .contact-box {
       padding: 36px;
@@ -495,52 +326,35 @@
       flex-wrap: wrap;
     }
 
-    .contact-box h2 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2rem, 3.6vw, 2.7rem);
-      font-weight: 600;
-      line-height: 1.05;
+    .contact-box h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2rem, 3.6vw, 2.7rem); font-weight: 600; line-height: 1.05; }
+    .contact-box p { margin-top: 6px; font-size: 14.5px; color: var(--muted); }
+
+    footer { padding: 26px 0 40px; font-size: 12.5px; color: var(--muted); text-align: center; }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: none;
+      place-items: center;
+      padding: 24px;
+      background: rgba(3, 12, 8, 0.88);
+      backdrop-filter: blur(10px);
     }
 
-    .contact-box p {
-      margin-top: 6px;
-      font-size: 14.5px;
-      color: var(--muted);
-    }
-
-    footer {
-      padding: 26px 0 40px;
-      font-size: 12.5px;
-      color: var(--muted);
-      text-align: center;
-    }
+    .lightbox.open { display: grid; }
+    .lightbox img { max-width: min(92vw, 960px); max-height: 84vh; border-radius: 14px; border: 1px solid rgba(167, 243, 208, 0.25); }
 
     @media (max-width: 900px) {
-      .hero-grid,
-      .dealer-grid {
-        grid-template-columns: 1fr;
-      }
-      .grid-3 {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .features {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .nav-links {
-        display: none;
-      }
+      .hero-grid, .dealer-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .features { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
     }
 
     @media (max-width: 560px) {
-      .grid-3,
-      .features,
-      .dealer-photos,
-      .dealer-stats {
-        grid-template-columns: 1fr;
-      }
-      .contact-box {
-        padding: 26px 20px;
-      }
+      .grid-3, .features, .dealer-photos, .dealer-stats { grid-template-columns: 1fr; }
+      .contact-box { padding: 26px 20px; }
     }
   </style>
 
@@ -553,31 +367,16 @@
         </div>
         <div class="grid-3">
           <article class="card">
-            <div class="card-media">
-              <img src="143988.jpg" alt="Single rough emerald crystal held in hand" />
-            </div>
-            <div class="card-body">
-              <h3>Single Rough Crystal</h3>
-              <span>Swat Valley, Pakistan</span>
-            </div>
+            <div class="card-media"><img src="IMG-20261219-WA0004.jpg" alt="Rough emerald lot 1" /></div>
+            <div class="card-body"><h3>Rough Lot 01</h3><span>Swat Valley, Pakistan</span></div>
           </article>
           <article class="card">
-            <div class="card-media">
-              <img src="143989.jpg" alt="Rough emerald parcel under inspection lamp" />
-            </div>
-            <div class="card-body">
-              <h3>Lamp-Inspected Parcel</h3>
-              <span>Natural Rough Lot</span>
-            </div>
+            <div class="card-media"><img src="IMG-20261219-WA0005.jpg" alt="Rough emerald lot 2" /></div>
+            <div class="card-body"><h3>Rough Lot 02</h3><span>Natural Rough Lot</span></div>
           </article>
           <article class="card">
-            <div class="card-media">
-              <img src="143990.jpg" alt="Close-up tray of rough emerald crystals" />
-            </div>
-            <div class="card-body">
-              <h3>Crystal Tray Close-Up</h3>
-              <span>Untreated Rough Stones</span>
-            </div>
+            <div class="card-media"><img src="IMG-20261219-WA0024.jpg" alt="Rough emerald lot 3" /></div>
+            <div class="card-body"><h3>Rough Lot 03</h3><span>Untreated Rough Stones</span></div>
           </article>
         </div>
       </div>
@@ -591,31 +390,16 @@
         </div>
         <div class="grid-3">
           <article class="card">
-            <div class="card-media">
-              <img src="143993.jpg" alt="Square-cut loose emerald" />
-            </div>
-            <div class="card-body">
-              <h3>Square-Cut Emerald</h3>
-              <span>Loose Faceted Stone</span>
-            </div>
+            <div class="card-media"><img src="IMG-20261219-WA0025.jpg" alt="Cut emerald 1" /></div>
+            <div class="card-body"><h3>Faceted Emerald 01</h3><span>Loose Faceted Stone</span></div>
           </article>
           <article class="card">
-            <div class="card-media">
-              <img src="143992.jpg" alt="Emerald-cut loose emerald" />
-            </div>
-            <div class="card-body">
-              <h3>Emerald-Cut Stone</h3>
-              <span>Loose Faceted Stone</span>
-            </div>
+            <div class="card-media"><img src="IMG-20261219-WA0026.jpg" alt="Cut emerald 2" /></div>
+            <div class="card-body"><h3>Faceted Emerald 02</h3><span>Loose Faceted Stone</span></div>
           </article>
           <article class="card">
-            <div class="card-media">
-              <img src="143991.jpg" alt="Finished emerald ring with accent stones" />
-            </div>
-            <div class="card-body">
-              <h3>Emerald Ring</h3>
-              <span>Finished Jewelry Piece</span>
-            </div>
+            <div class="card-media"><img src="IMG-20261219-WA0027.jpg" alt="Emerald ring" /></div>
+            <div class="card-body"><h3>Emerald Ring</h3><span>Finished Jewelry Piece</span></div>
           </article>
         </div>
       </div>
@@ -628,8 +412,8 @@
         </div>
         <div class="dealer-grid">
           <div class="dealer-photos">
-            <img src="143880_2.jpg" alt="Arshad Iqbal reading Emerald book" />
-            <img src="143883_2.jpg" alt="Arshad Iqbal on international travel" />
+            <img src="IMG-20261219-WA0028.jpg" alt="Arshad Iqbal portrait 1" />
+            <img src="IMG-20261219-WA0029.jpg" alt="Arshad Iqbal portrait 2" />
           </div>
           <div class="dealer-bio">
             <h3>Arshad Iqbal</h3>
@@ -639,22 +423,10 @@
               offerings in rubies and tourmaline.
             </p>
             <div class="dealer-stats">
-              <div class="stat">
-                <strong>10+ Years</strong>
-                <span>Gemstone Experience</span>
-              </div>
-              <div class="stat">
-                <strong>Emeralds First</strong>
-                <span>Rubies &amp; Tourmaline</span>
-              </div>
-              <div class="stat">
-                <strong>Swat, Pakistan</strong>
-                <span>Direct Origin</span>
-              </div>
-              <div class="stat">
-                <strong>Direct Desk</strong>
-                <span>+92 310 9542641</span>
-              </div>
+              <div class="stat"><strong>10+ Years</strong><span>Gemstone Experience</span></div>
+              <div class="stat"><strong>Emeralds First</strong><span>Rubies &amp; Tourmaline</span></div>
+              <div class="stat"><strong>Swat, Pakistan</strong><span>Direct Origin</span></div>
+              <div class="stat"><strong>Direct Desk</strong><span>+92 310 9542641</span></div>
             </div>
           </div>
         </div>
@@ -669,7 +441,7 @@
         </div>
         <div class="video-wrap">
           <video controls preload="metadata" playsinline>
-            <source src="143873_2.mp4" type="video/mp4" />
+            <source src="VID-20261219-WA0003.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>
@@ -692,9 +464,19 @@
   </main>
 
   <footer>
-    <div class="wrap">
-      Jgemeralds · Arshad Iqbal · Swat, Pakistan
-    </div>
+    <div class="wrap">Jgemeralds · Arshad Iqbal · Swat, Pakistan</div>
   </footer>
+
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" alt="Emerald preview" />
+  </div>
+  <script>
+    document.querySelectorAll('.card-media img').forEach((img) => {
+      img.addEventListener('click', () => {
+        document.getElementById('lightboxImg').src = img.src;
+        document.getElementById('lightbox').classList.add('open');
+      });
+    });
+  </script>
 </body>
 </html>
