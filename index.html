@@ -100,10 +100,10 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 14px;
       padding: 10px 14px 10px 18px;
       border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.92);
       border: 1px solid var(--gold-border);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
@@ -115,6 +115,7 @@
       align-items: center;
       gap: 12px;
       min-width: 0;
+      flex: 1 1 auto;
     }
 
     .brand-mark {
@@ -135,14 +136,18 @@
     .brand-text {
       display: flex;
       flex-direction: column;
-      line-height: 1.15;
+      line-height: 1.2;
+      min-width: 0;
     }
 
     .brand-title {
       font-family: var(--font-display);
-      font-size: 1rem;
-      letter-spacing: 0.08em;
+      font-size: clamp(0.76rem, 1.3vw, 1rem);
+      letter-spacing: 0.06em;
       color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .brand-sub {
@@ -151,6 +156,9 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .nav-links {
@@ -158,6 +166,7 @@
       align-items: center;
       gap: 22px;
       list-style: none;
+      flex-shrink: 0;
     }
 
     .nav-links a {
@@ -189,6 +198,7 @@
       box-shadow: 0 6px 18px rgba(184, 145, 63, 0.28);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .btn-wa-pill:hover {
@@ -204,9 +214,10 @@
 
     .hero-kicker {
       display: inline-block;
+      max-width: 100%;
       font-size: 0.74rem;
       font-weight: 700;
-      letter-spacing: 0.18em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--gold);
       margin-bottom: 14px;
@@ -218,11 +229,12 @@
 
     .hero-title {
       font-family: var(--font-display);
-      font-size: clamp(2.4rem, 5vw, 4.2rem);
-      line-height: 1.06;
-      letter-spacing: 0.04em;
+      font-size: clamp(1.65rem, 4.6vw, 4.2rem);
+      line-height: 1.12;
+      letter-spacing: 0.03em;
       color: var(--text-main);
       margin-bottom: 16px;
+      overflow-wrap: anywhere;
     }
 
     .hero-title span {
@@ -287,6 +299,7 @@
     /* Vault Sections */
     .vault-section {
       padding: 58px 0;
+      scroll-margin-top: 108px;
     }
 
     .section-head {
@@ -312,9 +325,10 @@
 
     .section-title {
       font-family: var(--font-display);
-      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-size: clamp(1.35rem, 3vw, 2.35rem);
       color: var(--text-main);
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
+      overflow-wrap: anywhere;
     }
 
     .section-note {
@@ -443,6 +457,30 @@
 
     @media (max-width: 860px) {
       .nav-links { display: none; }
+      .pill-nav {
+        border-radius: 24px;
+        padding: 8px 12px;
+        gap: 10px;
+      }
+      .brand-mark {
+        width: 34px;
+        height: 34px;
+        font-size: 0.86rem;
+      }
+      .brand-title {
+        font-size: 0.74rem;
+        letter-spacing: 0.04em;
+      }
+      .brand-sub {
+        font-size: 0.62rem;
+      }
+      .btn-wa-pill {
+        padding: 8px 14px;
+        font-size: 0.76rem;
+      }
+      .hero {
+        padding-top: 112px;
+      }
       .showcase-media,
       .showcase-media.portrait-friendly {
         aspect-ratio: 4 / 3;
